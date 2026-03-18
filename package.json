@@ -1,0 +1,17 @@
+{
+  "name": "tipjar-monorepo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "TipJar - Full-stack monorepo with NestJS backend and Next.js frontend",
+  "scripts": {
+    "dev": "pnpm -r --parallel dev",
+    "build": "pnpm -r build",
+    "lint": "pnpm -r lint",
+    "postgres:up": "docker-compose up -d",
+    "postgres:down": "docker-compose down",
+    "postgres:logs": "docker-compose logs -f postgres"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
